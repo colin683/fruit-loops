@@ -176,7 +176,11 @@ printAllLists();
 function fruitStats(name) {
 console.log(name)
 var x = fruits.indexOf(name);
-
+console.log("Calories: " + calories[x])
+console.log("Sugar: " + sugars[x] + "g")
+console.log("Total Carbohydrates: " + carbohydrates[x] + "g")
+console.log("Total Fat: " + fat[x] + "g")
+console.log("Protein: " + protein[x] + "g")
 }
 
 console.log("\nHere are some fruit stats:");
